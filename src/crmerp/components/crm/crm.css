@@ -1,0 +1,65 @@
+/* CRM: se apoya en erp.css y graficas.css */
+.crm-rango {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+.crm-rango .erp-chips {
+  margin-bottom: 0;
+}
+.crm-kanban {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(230px, 1fr));
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  align-items: start;
+}
+.crm-col {
+  background: #efe9dc;
+  border: 1px solid var(--linea);
+  border-radius: 12px;
+  padding: 14px;
+  min-width: 0;
+}
+.crm-col-cab {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+.crm-col-cab h2 {
+  font-size: 1.05rem;
+  margin: 0;
+}
+.crm-col-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.crm-tarjeta {
+  background: #fff;
+  border: 1px solid var(--linea);
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.crm-tarjeta-valor {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--oro);
+}
+.crm-col-vacia {
+  color: var(--ink-2);
+  font-size: 0.85rem;
+  text-align: center;
+  padding: 12px 4px;
+  margin: 0;
+}
+.erp-dos-col > * {
+  min-width: 0;
+}

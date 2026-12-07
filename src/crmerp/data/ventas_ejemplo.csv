@@ -1,0 +1,1002 @@
+﻿ID_Venta,Fecha_Venta,Nombre_Cliente,Categoria_Seccion,Estado,Ciudad,Servicio_Contratado,Metodo_Pago,Precio_Unitario,Cantidad,Total_Venta
+VTA-10001,01/08/2024,Taller González S.A. de C.V.,Negocios,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10002,01/08/2024,Boutique Flores S.A. de C.V.,Torneos,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10003,02/08/2024,Estudio Hernández S.A. de C.V.,Contacto,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10004,03/08/2024,Artesanías Juan Cruz,Artesanos,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10005,04/08/2024,Comercializadora Pérez S.A. de C.V.,Mapa,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10006,04/08/2024,Tours Pérez,Turismo,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10007,06/08/2024,Inmobiliaria López,Bienes y raíces,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10008,07/08/2024,Estudio García S.A. de C.V.,Mapa,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10009,07/08/2024,Inmobiliaria Cruz,Bienes y raíces,Jalisco,Guadalajara,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10010,08/08/2024,Restaurante García S.A. de C.V.,Entrevistas,Tamaulipas,Tampico,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10011,09/08/2024,Agencia Martínez S.A. de C.V.,Entrevistas,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10012,10/08/2024,Taller Ramírez S.A. de C.V.,Negocios,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10013,10/08/2024,Boutique Martínez S.A. de C.V.,Mapa,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10014,11/08/2024,Agencia Cruz S.A. de C.V.,Entrevistas,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10015,12/08/2024,Inmobiliaria Ramírez,Bienes y raíces,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10016,13/08/2024,Restaurante Martínez S.A. de C.V.,Contacto,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10017,16/08/2024,Grupo Martínez S.A. de C.V.,Entrevistas,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10018,18/08/2024,Ecoturismo García,Turismo,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Crédito,3000,2,6000
+VTA-10019,20/08/2024,Artesanías María Martínez,Artesanos,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10020,20/08/2024,Restaurante Ramírez S.A. de C.V.,Negocios,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Débito,3000,2,6000
+VTA-10021,21/08/2024,Grupo Ramírez S.A. de C.V.,Contacto,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10022,21/08/2024,Hotel Ramírez S.A. de C.V.,Directorio,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10023,22/08/2024,Restaurante Martínez,Turismo,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10024,25/08/2024,Restaurante González S.A. de C.V.,Mapa,Nuevo León,Monterrey,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10025,26/08/2024,Restaurante García S.A. de C.V.,Entrevistas,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10026,26/08/2024,Servicios García S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10027,26/08/2024,Hotel Martínez S.A. de C.V.,Torneos,Querétaro,Querétaro,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10028,27/08/2024,Comercializadora Cruz S.A. de C.V.,Torneos,CDMX,Ciudad de México,Apartado en negocio,Tarjeta de Débito,300,3,900
+VTA-10029,28/08/2024,Artesanías Juan González,Artesanos,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10030,28/08/2024,Comercializadora López S.A. de C.V.,Negocios,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10031,28/08/2024,Boutique López S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10032,29/08/2024,Grupo Ramírez S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10033,30/08/2024,Servicios Sánchez S.A. de C.V.,Negocios,Puebla,Puebla,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10034,30/08/2024,Inmobiliaria García,Bienes y raíces,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10035,31/08/2024,Taller Pérez S.A. de C.V.,Negocios,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10036,01/09/2024,Servicios Pérez S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10037,02/09/2024,Hotel García S.A. de C.V.,Torneos,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10038,02/09/2024,Boutique López S.A. de C.V.,Mapa,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10039,02/09/2024,Inmobiliaria López,Bienes y raíces,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10040,06/09/2024,Comercializadora López S.A. de C.V.,Negocios,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10041,09/09/2024,Servicios Pérez S.A. de C.V.,Directorio,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10042,09/09/2024,Estudio López S.A. de C.V.,Contacto,CDMX,Ciudad de México,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10043,10/09/2024,Taller García S.A. de C.V.,Contacto,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10044,10/09/2024,Estudio Ramírez S.A. de C.V.,Torneos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10045,11/09/2024,Restaurante Martínez S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10046,12/09/2024,Agencia Cruz S.A. de C.V.,Entrevistas,Puebla,Puebla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10047,12/09/2024,Inmobiliaria Flores,Bienes y raíces,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10048,14/09/2024,Hotel Martínez S.A. de C.V.,Directorio,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10049,15/09/2024,Consultoría Ramírez S.A. de C.V.,Directorio,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10050,15/09/2024,Artesanías Juana Martínez,Artesanos,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10051,16/09/2024,Restaurante Sánchez S.A. de C.V.,Contacto,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10052,17/09/2024,Boutique Martínez S.A. de C.V.,Negocios,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10053,18/09/2024,Consultoría Flores S.A. de C.V.,Mapa,Querétaro,Querétaro,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10054,21/09/2024,Consultoría Sánchez S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10055,21/09/2024,Consultoría Flores S.A. de C.V.,Directorio,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10056,21/09/2024,Grupo Martínez S.A. de C.V.,Directorio,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Débito,3000,2,6000
+VTA-10057,21/09/2024,Grupo Cruz S.A. de C.V.,Entrevistas,CDMX,Ciudad de México,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10058,22/09/2024,Agencia Martínez S.A. de C.V.,Contacto,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10059,23/09/2024,Tours García,Turismo,CDMX,Ciudad de México,Micrositio corporativo,Tarjeta de Crédito,2500,3,7500
+VTA-10060,25/09/2024,Restaurante Pérez S.A. de C.V.,Negocios,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10061,27/09/2024,Artesanías Guadalupe López,Artesanos,Nuevo León,Monterrey,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10062,28/09/2024,Grupo Cruz S.A. de C.V.,Entrevistas,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10063,28/09/2024,Hotel Hernández,Turismo,CDMX,Ciudad de México,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10064,29/09/2024,Grupo Hernández S.A. de C.V.,Directorio,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10065,29/09/2024,Artesanías Rosa Cruz,Artesanos,Jalisco,Guadalajara,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10066,30/09/2024,Comercializadora Flores S.A. de C.V.,Negocios,Estado de México,Toluca,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10067,30/09/2024,Grupo Martínez S.A. de C.V.,Torneos,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10068,02/10/2024,Servicios Hernández S.A. de C.V.,Mapa,CDMX,Ciudad de México,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10069,02/10/2024,Artesanías Francisco González,Artesanos,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10070,03/10/2024,Consultoría Pérez S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10071,05/10/2024,Hotel Ramírez S.A. de C.V.,Torneos,CDMX,Ciudad de México,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10072,05/10/2024,Restaurante García S.A. de C.V.,Directorio,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10073,05/10/2024,Agencia López S.A. de C.V.,Contacto,Estado de México,Toluca,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10074,07/10/2024,Estudio Cruz S.A. de C.V.,Entrevistas,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10075,09/10/2024,Grupo García S.A. de C.V.,Entrevistas,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Débito,3000,2,6000
+VTA-10076,09/10/2024,Consultoría Cruz S.A. de C.V.,Contacto,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10077,10/10/2024,Consultoría Ramírez S.A. de C.V.,Negocios,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10078,10/10/2024,Tours Pérez,Turismo,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10079,10/10/2024,Restaurante González,Turismo,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10080,10/10/2024,Servicios Pérez S.A. de C.V.,Contacto,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10081,10/10/2024,Agencia López S.A. de C.V.,Mapa,CDMX,Ciudad de México,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10082,11/10/2024,Inmobiliaria Cruz,Bienes y raíces,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10083,11/10/2024,Agencia López S.A. de C.V.,Torneos,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Crédito,3000,3,9000
+VTA-10084,11/10/2024,Restaurante Pérez S.A. de C.V.,Mapa,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10085,12/10/2024,Inmobiliaria González,Bienes y raíces,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10086,12/10/2024,Consultoría Pérez S.A. de C.V.,Mapa,Nuevo León,Monterrey,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10087,13/10/2024,Tours López,Turismo,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10088,14/10/2024,Hotel Cruz S.A. de C.V.,Contacto,Estado de México,Toluca,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10089,14/10/2024,Restaurante Pérez S.A. de C.V.,Mapa,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10090,15/10/2024,Hotel Martínez S.A. de C.V.,Contacto,CDMX,Ciudad de México,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10091,17/10/2024,Servicios González S.A. de C.V.,Negocios,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10092,17/10/2024,Restaurante García S.A. de C.V.,Mapa,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10093,17/10/2024,Hotel Flores,Turismo,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,3,900
+VTA-10094,19/10/2024,Servicios Ramírez S.A. de C.V.,Contacto,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10095,20/10/2024,Ecoturismo González,Turismo,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10096,20/10/2024,Grupo Hernández S.A. de C.V.,Mapa,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10097,21/10/2024,Tours Martínez,Turismo,Jalisco,Guadalajara,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10098,22/10/2024,Hotel Ramírez S.A. de C.V.,Entrevistas,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Débito,3000,3,9000
+VTA-10099,22/10/2024,Hotel García S.A. de C.V.,Entrevistas,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10100,23/10/2024,Restaurante Cruz S.A. de C.V.,Negocios,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10101,23/10/2024,Restaurante Martínez S.A. de C.V.,Contacto,Estado de México,Toluca,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10102,25/10/2024,Consultoría Sánchez S.A. de C.V.,Contacto,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10103,26/10/2024,Grupo Hernández S.A. de C.V.,Torneos,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10104,27/10/2024,Restaurante Martínez S.A. de C.V.,Entrevistas,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10105,27/10/2024,Servicios Flores S.A. de C.V.,Torneos,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10106,28/10/2024,Inmobiliaria Ramírez,Bienes y raíces,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10107,29/10/2024,Taller Ramírez S.A. de C.V.,Contacto,Jalisco,Guadalajara,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10108,02/11/2024,Boutique Hernández S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10109,03/11/2024,Servicios Martínez S.A. de C.V.,Torneos,CDMX,Ciudad de México,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10110,03/11/2024,Artesanías Rosa Hernández,Artesanos,Nuevo León,Monterrey,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10111,04/11/2024,Hotel Pérez S.A. de C.V.,Negocios,Veracruz,Papantla,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10112,04/11/2024,Inmobiliaria Sánchez,Bienes y raíces,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10113,04/11/2024,Taller González S.A. de C.V.,Entrevistas,Tamaulipas,Tampico,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10114,04/11/2024,Estudio Pérez S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10115,05/11/2024,Boutique Sánchez S.A. de C.V.,Negocios,Nuevo León,Monterrey,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10116,08/11/2024,Boutique Pérez S.A. de C.V.,Mapa,Tamaulipas,Tampico,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10117,08/11/2024,Consultoría Cruz S.A. de C.V.,Mapa,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10118,09/11/2024,Servicios López S.A. de C.V.,Directorio,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10119,09/11/2024,Grupo Pérez S.A. de C.V.,Directorio,Veracruz,Papantla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10120,11/11/2024,Estudio Flores S.A. de C.V.,Negocios,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10121,11/11/2024,Estudio Pérez S.A. de C.V.,Entrevistas,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10122,12/11/2024,Consultoría López S.A. de C.V.,Contacto,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10123,13/11/2024,Taller Martínez S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10124,13/11/2024,Servicios Martínez S.A. de C.V.,Directorio,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10125,13/11/2024,Servicios González S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10126,14/11/2024,Hotel Sánchez S.A. de C.V.,Entrevistas,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10127,15/11/2024,Artesanías Pedro Ramírez,Artesanos,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10128,17/11/2024,Estudio González S.A. de C.V.,Directorio,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10129,17/11/2024,Taller Cruz S.A. de C.V.,Directorio,Tamaulipas,Tampico,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10130,18/11/2024,Comercializadora Flores S.A. de C.V.,Mapa,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10131,18/11/2024,Restaurante Hernández S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10132,19/11/2024,Ecoturismo López,Turismo,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,3,900
+VTA-10133,19/11/2024,Hotel Sánchez,Turismo,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10134,20/11/2024,Inmobiliaria Martínez,Bienes y raíces,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10135,20/11/2024,Estudio García S.A. de C.V.,Torneos,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10136,21/11/2024,Taller López S.A. de C.V.,Negocios,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10137,23/11/2024,Comercializadora Martínez S.A. de C.V.,Mapa,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10138,23/11/2024,Inmobiliaria Ramírez,Bienes y raíces,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Débito,3000,3,9000
+VTA-10139,23/11/2024,Restaurante Pérez S.A. de C.V.,Entrevistas,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10140,23/11/2024,Grupo González S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10141,26/11/2024,Taller Ramírez S.A. de C.V.,Negocios,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10142,26/11/2024,Restaurante López,Turismo,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10143,26/11/2024,Artesanías Juan Martínez,Artesanos,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10144,27/11/2024,Inmobiliaria Sánchez,Bienes y raíces,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10145,27/11/2024,Artesanías Antonio Cruz,Artesanos,Nuevo León,Monterrey,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10146,27/11/2024,Hotel Pérez S.A. de C.V.,Directorio,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10147,01/12/2024,Consultoría Ramírez S.A. de C.V.,Torneos,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10148,01/12/2024,Artesanías Guadalupe González,Artesanos,CDMX,Ciudad de México,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10149,02/12/2024,Ecoturismo García,Turismo,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Débito,3000,3,9000
+VTA-10150,02/12/2024,Consultoría Sánchez S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10151,02/12/2024,Servicios Ramírez S.A. de C.V.,Mapa,Nuevo León,Monterrey,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10152,03/12/2024,Estudio García S.A. de C.V.,Mapa,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10153,06/12/2024,Taller Cruz S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10154,06/12/2024,Artesanías Margarita Ramírez,Artesanos,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10155,07/12/2024,Agencia García S.A. de C.V.,Entrevistas,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10156,08/12/2024,Estudio Hernández S.A. de C.V.,Contacto,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10157,09/12/2024,Boutique López S.A. de C.V.,Directorio,Estado de México,Toluca,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10158,09/12/2024,Artesanías Rosa Flores,Artesanos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10159,09/12/2024,Artesanías Francisco Sánchez,Artesanos,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10160,10/12/2024,Ecoturismo Flores,Turismo,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10161,12/12/2024,Hotel Ramírez S.A. de C.V.,Directorio,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10162,13/12/2024,Ecoturismo Flores,Turismo,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10163,14/12/2024,Boutique González S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10164,14/12/2024,Inmobiliaria Cruz,Bienes y raíces,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10165,15/12/2024,Restaurante González S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10166,16/12/2024,Servicios González S.A. de C.V.,Contacto,Estado de México,Toluca,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10167,17/12/2024,Restaurante González S.A. de C.V.,Directorio,Nuevo León,Monterrey,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10168,20/12/2024,Artesanías María Hernández,Artesanos,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10169,20/12/2024,Comercializadora López S.A. de C.V.,Mapa,Puebla,Puebla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10170,21/12/2024,Ecoturismo Pérez,Turismo,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10171,21/12/2024,Artesanías Francisco Martínez,Artesanos,Puebla,Puebla,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10172,22/12/2024,Comercializadora González S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10173,25/12/2024,Comercializadora Flores S.A. de C.V.,Entrevistas,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10174,29/12/2024,Grupo Ramírez S.A. de C.V.,Mapa,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10175,30/12/2024,Taller Flores S.A. de C.V.,Entrevistas,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10176,30/12/2024,Estudio López S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10177,31/12/2024,Agencia Flores S.A. de C.V.,Contacto,Tamaulipas,Tampico,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10178,02/01/2025,Restaurante García S.A. de C.V.,Contacto,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10179,04/01/2025,Estudio Cruz S.A. de C.V.,Torneos,Tamaulipas,Tampico,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10180,04/01/2025,Restaurante Martínez S.A. de C.V.,Torneos,Estado de México,Toluca,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10181,04/01/2025,Inmobiliaria Sánchez,Bienes y raíces,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10182,04/01/2025,Restaurante Sánchez S.A. de C.V.,Directorio,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10183,04/01/2025,Agencia Martínez S.A. de C.V.,Mapa,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10184,06/01/2025,Consultoría González S.A. de C.V.,Torneos,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10185,06/01/2025,Estudio Hernández S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10186,07/01/2025,Boutique Ramírez S.A. de C.V.,Entrevistas,Tamaulipas,Tampico,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10187,07/01/2025,Inmobiliaria Martínez,Bienes y raíces,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10188,09/01/2025,Restaurante Martínez S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10189,09/01/2025,Taller Cruz S.A. de C.V.,Torneos,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10190,09/01/2025,Inmobiliaria Pérez,Bienes y raíces,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10191,10/01/2025,Restaurante Sánchez S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10192,11/01/2025,Comercializadora García S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10193,11/01/2025,Hotel Pérez,Turismo,Jalisco,Guadalajara,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10194,11/01/2025,Inmobiliaria Hernández,Bienes y raíces,Estado de México,Toluca,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10195,13/01/2025,Inmobiliaria Ramírez,Bienes y raíces,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10196,13/01/2025,Taller López S.A. de C.V.,Entrevistas,CDMX,Ciudad de México,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10197,14/01/2025,Inmobiliaria Pérez,Bienes y raíces,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10198,14/01/2025,Restaurante Pérez S.A. de C.V.,Torneos,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10199,15/01/2025,Boutique Flores S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10200,15/01/2025,Servicios Ramírez S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,3,900
+VTA-10201,16/01/2025,Estudio González S.A. de C.V.,Entrevistas,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10202,17/01/2025,Consultoría Sánchez S.A. de C.V.,Contacto,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10203,17/01/2025,Agencia García S.A. de C.V.,Directorio,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10204,18/01/2025,Agencia Sánchez S.A. de C.V.,Negocios,Puebla,Puebla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10205,19/01/2025,Inmobiliaria Flores,Bienes y raíces,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10206,21/01/2025,Restaurante García S.A. de C.V.,Entrevistas,Puebla,Puebla,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10207,23/01/2025,Estudio Hernández S.A. de C.V.,Contacto,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10208,26/01/2025,Comercializadora García S.A. de C.V.,Contacto,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10209,28/01/2025,Inmobiliaria Cruz,Bienes y raíces,Jalisco,Guadalajara,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10210,28/01/2025,Comercializadora Pérez S.A. de C.V.,Directorio,Estado de México,Toluca,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10211,29/01/2025,Taller Cruz S.A. de C.V.,Contacto,Jalisco,Guadalajara,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10212,30/01/2025,Hotel Pérez S.A. de C.V.,Contacto,Nuevo León,Monterrey,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10213,30/01/2025,Inmobiliaria Cruz,Bienes y raíces,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10214,31/01/2025,Agencia López S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10215,31/01/2025,Tours Cruz,Turismo,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10216,03/02/2025,Estudio González S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10217,03/02/2025,Estudio García S.A. de C.V.,Torneos,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10218,04/02/2025,Hotel Sánchez S.A. de C.V.,Directorio,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10219,06/02/2025,Boutique Flores S.A. de C.V.,Directorio,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10220,07/02/2025,Consultoría López S.A. de C.V.,Torneos,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10221,11/02/2025,Estudio Flores S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10222,11/02/2025,Agencia Cruz S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10223,11/02/2025,Restaurante Flores S.A. de C.V.,Mapa,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10224,11/02/2025,Servicios Flores S.A. de C.V.,Entrevistas,Jalisco,Guadalajara,Banner en pantalla de inicio,Tarjeta de Crédito,3000,3,9000
+VTA-10225,12/02/2025,Grupo Hernández S.A. de C.V.,Mapa,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Débito,2500,3,7500
+VTA-10226,13/02/2025,Servicios Cruz S.A. de C.V.,Mapa,Tamaulipas,Tampico,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10227,13/02/2025,Restaurante Cruz S.A. de C.V.,Torneos,Tamaulipas,Tampico,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10228,13/02/2025,Boutique Ramírez S.A. de C.V.,Contacto,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10229,13/02/2025,Grupo Hernández S.A. de C.V.,Mapa,CDMX,Ciudad de México,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10230,14/02/2025,Comercializadora Flores S.A. de C.V.,Contacto,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,3,900
+VTA-10231,14/02/2025,Inmobiliaria Pérez,Bienes y raíces,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10232,15/02/2025,Grupo García S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10233,16/02/2025,Servicios López S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10234,18/02/2025,Ecoturismo Martínez,Turismo,Estado de México,Toluca,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10235,20/02/2025,Hotel Pérez S.A. de C.V.,Negocios,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10236,20/02/2025,Comercializadora Pérez S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10237,20/02/2025,Consultoría Ramírez S.A. de C.V.,Negocios,Querétaro,Querétaro,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10238,20/02/2025,Boutique Sánchez S.A. de C.V.,Contacto,Tamaulipas,Tampico,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10239,21/02/2025,Grupo García S.A. de C.V.,Mapa,CDMX,Ciudad de México,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10240,21/02/2025,Consultoría Martínez S.A. de C.V.,Directorio,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10241,22/02/2025,Restaurante González S.A. de C.V.,Contacto,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10242,25/02/2025,Restaurante Sánchez S.A. de C.V.,Contacto,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10243,26/02/2025,Taller Sánchez S.A. de C.V.,Entrevistas,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10244,28/02/2025,Grupo González S.A. de C.V.,Mapa,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10245,03/03/2025,Restaurante Sánchez S.A. de C.V.,Negocios,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10246,04/03/2025,Hotel Hernández,Turismo,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10247,04/03/2025,Artesanías María Cruz,Artesanos,Jalisco,Guadalajara,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10248,04/03/2025,Comercializadora Pérez S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10249,05/03/2025,Consultoría González S.A. de C.V.,Entrevistas,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10250,05/03/2025,Inmobiliaria González,Bienes y raíces,Estado de México,Toluca,Banner en pantalla de inicio,Tarjeta de Débito,3000,2,6000
+VTA-10251,05/03/2025,Taller González S.A. de C.V.,Negocios,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10252,06/03/2025,Taller Ramírez S.A. de C.V.,Entrevistas,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10253,06/03/2025,Consultoría García S.A. de C.V.,Torneos,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10254,07/03/2025,Estudio García S.A. de C.V.,Negocios,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10255,07/03/2025,Taller Flores S.A. de C.V.,Entrevistas,Tamaulipas,Tampico,Apartado en negocio,Tarjeta de Débito,300,3,900
+VTA-10256,07/03/2025,Hotel Hernández,Turismo,Estado de México,Toluca,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10257,08/03/2025,Agencia Hernández S.A. de C.V.,Mapa,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10258,08/03/2025,Servicios Flores S.A. de C.V.,Contacto,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10259,09/03/2025,Grupo Hernández S.A. de C.V.,Mapa,Estado de México,Toluca,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10260,10/03/2025,Restaurante López,Turismo,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10261,11/03/2025,Tours García,Turismo,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10262,12/03/2025,Artesanías José Pérez,Artesanos,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10263,12/03/2025,Ecoturismo Martínez,Turismo,Jalisco,Guadalajara,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10264,13/03/2025,Restaurante Cruz S.A. de C.V.,Entrevistas,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10265,13/03/2025,Restaurante Sánchez S.A. de C.V.,Entrevistas,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10266,13/03/2025,Grupo Pérez S.A. de C.V.,Torneos,Querétaro,Querétaro,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10267,13/03/2025,Grupo García S.A. de C.V.,Negocios,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10268,14/03/2025,Comercializadora Pérez S.A. de C.V.,Directorio,Estado de México,Toluca,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10269,14/03/2025,Hotel López S.A. de C.V.,Entrevistas,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10270,14/03/2025,Estudio Pérez S.A. de C.V.,Negocios,Querétaro,Querétaro,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10271,15/03/2025,Boutique Ramírez S.A. de C.V.,Contacto,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10272,16/03/2025,Consultoría Sánchez S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,3,900
+VTA-10273,17/03/2025,Agencia Flores S.A. de C.V.,Directorio,Nuevo León,Monterrey,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10274,17/03/2025,Artesanías Antonio González,Artesanos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10275,18/03/2025,Inmobiliaria Ramírez,Bienes y raíces,CDMX,Ciudad de México,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10276,19/03/2025,Artesanías Rosa Cruz,Artesanos,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10277,19/03/2025,Comercializadora Flores S.A. de C.V.,Negocios,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10278,21/03/2025,Inmobiliaria Pérez,Bienes y raíces,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10279,22/03/2025,Restaurante Ramírez S.A. de C.V.,Entrevistas,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10280,22/03/2025,Restaurante Sánchez S.A. de C.V.,Torneos,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10281,23/03/2025,Comercializadora Pérez S.A. de C.V.,Contacto,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10282,23/03/2025,Grupo López S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10283,24/03/2025,Inmobiliaria Sánchez,Bienes y raíces,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10284,25/03/2025,Boutique Ramírez S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10285,25/03/2025,Restaurante Hernández,Turismo,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10286,27/03/2025,Estudio García S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10287,27/03/2025,Comercializadora González S.A. de C.V.,Entrevistas,Estado de México,Toluca,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10288,29/03/2025,Consultoría Cruz S.A. de C.V.,Entrevistas,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10289,29/03/2025,Consultoría Hernández S.A. de C.V.,Contacto,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,3,900
+VTA-10290,29/03/2025,Tours Flores,Turismo,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10291,31/03/2025,Agencia Ramírez S.A. de C.V.,Entrevistas,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Crédito,3000,3,9000
+VTA-10292,31/03/2025,Estudio Cruz S.A. de C.V.,Entrevistas,Puebla,Puebla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10293,01/04/2025,Agencia Flores S.A. de C.V.,Mapa,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10294,02/04/2025,Grupo Pérez S.A. de C.V.,Contacto,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10295,02/04/2025,Restaurante Cruz,Turismo,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10296,02/04/2025,Consultoría Hernández S.A. de C.V.,Contacto,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10297,03/04/2025,Grupo Flores S.A. de C.V.,Torneos,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10298,04/04/2025,Grupo Cruz S.A. de C.V.,Mapa,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10299,04/04/2025,Boutique Cruz S.A. de C.V.,Mapa,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10300,05/04/2025,Grupo Cruz S.A. de C.V.,Mapa,Puebla,Puebla,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10301,06/04/2025,Servicios Flores S.A. de C.V.,Torneos,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Débito,3000,2,6000
+VTA-10302,06/04/2025,Estudio Ramírez S.A. de C.V.,Contacto,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10303,07/04/2025,Inmobiliaria Pérez,Bienes y raíces,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10304,07/04/2025,Boutique Flores S.A. de C.V.,Entrevistas,Nuevo León,Monterrey,Banner en pantalla de inicio,Tarjeta de Débito,3000,2,6000
+VTA-10305,07/04/2025,Hotel Pérez,Turismo,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10306,08/04/2025,Restaurante López S.A. de C.V.,Torneos,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10307,08/04/2025,Hotel Hernández S.A. de C.V.,Contacto,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10308,08/04/2025,Artesanías Pedro Sánchez,Artesanos,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10309,08/04/2025,Restaurante García S.A. de C.V.,Contacto,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10310,09/04/2025,Comercializadora Martínez S.A. de C.V.,Contacto,Puebla,Puebla,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10311,10/04/2025,Agencia García S.A. de C.V.,Torneos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10312,10/04/2025,Consultoría Martínez S.A. de C.V.,Torneos,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10313,11/04/2025,Restaurante Martínez,Turismo,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10314,11/04/2025,Ecoturismo López,Turismo,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,3,9000
+VTA-10315,11/04/2025,Restaurante Ramírez,Turismo,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10316,12/04/2025,Taller Sánchez S.A. de C.V.,Entrevistas,Nuevo León,Monterrey,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10317,12/04/2025,Consultoría González S.A. de C.V.,Negocios,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10318,13/04/2025,Artesanías Margarita González,Artesanos,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,3,7500
+VTA-10319,13/04/2025,Taller Martínez S.A. de C.V.,Torneos,CDMX,Ciudad de México,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10320,13/04/2025,Grupo Pérez S.A. de C.V.,Contacto,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10321,15/04/2025,Estudio González S.A. de C.V.,Negocios,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10322,15/04/2025,Agencia García S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10323,15/04/2025,Grupo Hernández S.A. de C.V.,Mapa,Nuevo León,Monterrey,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10324,16/04/2025,Restaurante González S.A. de C.V.,Torneos,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10325,18/04/2025,Hotel López,Turismo,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10326,20/04/2025,Boutique Hernández S.A. de C.V.,Torneos,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10327,22/04/2025,Estudio Cruz S.A. de C.V.,Mapa,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10328,23/04/2025,Restaurante Ramírez,Turismo,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10329,24/04/2025,Boutique Hernández S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10330,25/04/2025,Artesanías Guadalupe Martínez,Artesanos,Veracruz,Papantla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10331,25/04/2025,Inmobiliaria Cruz,Bienes y raíces,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10332,26/04/2025,Servicios Flores S.A. de C.V.,Mapa,Querétaro,Querétaro,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10333,27/04/2025,Artesanías María Flores,Artesanos,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10334,27/04/2025,Taller González S.A. de C.V.,Contacto,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10335,28/04/2025,Agencia Hernández S.A. de C.V.,Torneos,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10336,28/04/2025,Ecoturismo González,Turismo,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10337,28/04/2025,Servicios Pérez S.A. de C.V.,Contacto,Veracruz,Papantla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10338,29/04/2025,Estudio Pérez S.A. de C.V.,Negocios,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10339,29/04/2025,Tours López,Turismo,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Crédito,3000,2,6000
+VTA-10340,29/04/2025,Artesanías Antonio Flores,Artesanos,Puebla,Puebla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10341,29/04/2025,Inmobiliaria Sánchez,Bienes y raíces,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10342,29/04/2025,Inmobiliaria Flores,Bienes y raíces,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10343,29/04/2025,Artesanías María Ramírez,Artesanos,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10344,01/05/2025,Estudio García S.A. de C.V.,Negocios,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10345,01/05/2025,Artesanías Juan González,Artesanos,Veracruz,Papantla,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10346,01/05/2025,Agencia Ramírez S.A. de C.V.,Mapa,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10347,02/05/2025,Consultoría Pérez S.A. de C.V.,Mapa,Estado de México,Toluca,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10348,02/05/2025,Servicios Cruz S.A. de C.V.,Torneos,Tamaulipas,Tampico,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10349,04/05/2025,Estudio Cruz S.A. de C.V.,Contacto,Jalisco,Guadalajara,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10350,04/05/2025,Artesanías Juana Flores,Artesanos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10351,05/05/2025,Artesanías Francisco López,Artesanos,Nuevo León,Monterrey,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10352,06/05/2025,Ecoturismo González,Turismo,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Crédito,3000,3,9000
+VTA-10353,06/05/2025,Grupo Ramírez S.A. de C.V.,Contacto,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10354,07/05/2025,Inmobiliaria Ramírez,Bienes y raíces,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10355,09/05/2025,Grupo Hernández S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10356,09/05/2025,Tours García,Turismo,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10357,10/05/2025,Artesanías Francisco Flores,Artesanos,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10358,11/05/2025,Servicios Martínez S.A. de C.V.,Mapa,Estado de México,Toluca,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10359,11/05/2025,Grupo Cruz S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,3,900
+VTA-10360,11/05/2025,Inmobiliaria Martínez,Bienes y raíces,Estado de México,Toluca,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10361,12/05/2025,Estudio Flores S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10362,12/05/2025,Grupo Pérez S.A. de C.V.,Entrevistas,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,3,900
+VTA-10363,12/05/2025,Boutique López S.A. de C.V.,Entrevistas,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10364,12/05/2025,Servicios Martínez S.A. de C.V.,Contacto,Querétaro,Querétaro,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10365,13/05/2025,Ecoturismo Pérez,Turismo,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10366,13/05/2025,Restaurante Ramírez S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10367,13/05/2025,Consultoría Cruz S.A. de C.V.,Entrevistas,Nuevo León,Monterrey,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10368,13/05/2025,Consultoría García S.A. de C.V.,Torneos,Veracruz,Papantla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10369,13/05/2025,Grupo Sánchez S.A. de C.V.,Contacto,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10370,14/05/2025,Boutique Pérez S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10371,16/05/2025,Grupo López S.A. de C.V.,Mapa,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10372,17/05/2025,Inmobiliaria Hernández,Bienes y raíces,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10373,18/05/2025,Comercializadora García S.A. de C.V.,Torneos,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10374,19/05/2025,Artesanías María Hernández,Artesanos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10375,20/05/2025,Taller López S.A. de C.V.,Directorio,CDMX,Ciudad de México,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10376,20/05/2025,Grupo García S.A. de C.V.,Directorio,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10377,21/05/2025,Taller González S.A. de C.V.,Mapa,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10378,24/05/2025,Grupo Martínez S.A. de C.V.,Negocios,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10379,28/05/2025,Hotel Cruz S.A. de C.V.,Contacto,Puebla,Puebla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10380,28/05/2025,Artesanías Juana López,Artesanos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10381,29/05/2025,Inmobiliaria Hernández,Bienes y raíces,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10382,30/05/2025,Taller Martínez S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10383,31/05/2025,Servicios Martínez S.A. de C.V.,Directorio,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10384,31/05/2025,Artesanías Juan García,Artesanos,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10385,02/06/2025,Servicios Ramírez S.A. de C.V.,Contacto,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10386,02/06/2025,Hotel Sánchez S.A. de C.V.,Contacto,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10387,03/06/2025,Restaurante López S.A. de C.V.,Entrevistas,Estado de México,Toluca,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10388,04/06/2025,Restaurante Sánchez,Turismo,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10389,04/06/2025,Taller González S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10390,05/06/2025,Tours Flores,Turismo,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10391,05/06/2025,Restaurante Ramírez S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10392,06/06/2025,Artesanías Guadalupe González,Artesanos,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10393,08/06/2025,Servicios Pérez S.A. de C.V.,Contacto,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10394,09/06/2025,Consultoría Pérez S.A. de C.V.,Negocios,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10395,10/06/2025,Restaurante López S.A. de C.V.,Negocios,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10396,10/06/2025,Restaurante Cruz S.A. de C.V.,Negocios,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10397,11/06/2025,Estudio Hernández S.A. de C.V.,Mapa,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10398,12/06/2025,Artesanías Guadalupe Hernández,Artesanos,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10399,13/06/2025,Servicios Ramírez S.A. de C.V.,Torneos,Tamaulipas,Tampico,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10400,14/06/2025,Restaurante López,Turismo,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10401,15/06/2025,Inmobiliaria Sánchez,Bienes y raíces,Nuevo León,Monterrey,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10402,16/06/2025,Restaurante Hernández S.A. de C.V.,Mapa,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10403,16/06/2025,Restaurante Ramírez S.A. de C.V.,Entrevistas,CDMX,Ciudad de México,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10404,18/06/2025,Taller Flores S.A. de C.V.,Torneos,Tamaulipas,Tampico,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10405,18/06/2025,Agencia Cruz S.A. de C.V.,Directorio,CDMX,Ciudad de México,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10406,18/06/2025,Grupo Martínez S.A. de C.V.,Directorio,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10407,18/06/2025,Inmobiliaria Flores,Bienes y raíces,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10408,19/06/2025,Ecoturismo García,Turismo,Tamaulipas,Tampico,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10409,20/06/2025,Inmobiliaria Martínez,Bienes y raíces,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10410,20/06/2025,Restaurante Hernández S.A. de C.V.,Entrevistas,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10411,20/06/2025,Artesanías Francisco Flores,Artesanos,Veracruz,Papantla,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10412,20/06/2025,Agencia González S.A. de C.V.,Entrevistas,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10413,21/06/2025,Grupo López S.A. de C.V.,Contacto,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10414,24/06/2025,Estudio Ramírez S.A. de C.V.,Mapa,Jalisco,Guadalajara,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10415,26/06/2025,Restaurante Martínez,Turismo,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10416,27/06/2025,Agencia García S.A. de C.V.,Negocios,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10417,28/06/2025,Inmobiliaria López,Bienes y raíces,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10418,29/06/2025,Servicios Flores S.A. de C.V.,Entrevistas,Tamaulipas,Tampico,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10419,29/06/2025,Grupo Cruz S.A. de C.V.,Negocios,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10420,01/07/2025,Servicios Ramírez S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10421,01/07/2025,Inmobiliaria Ramírez,Bienes y raíces,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10422,02/07/2025,Agencia López S.A. de C.V.,Entrevistas,Puebla,Puebla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10423,03/07/2025,Hotel Hernández S.A. de C.V.,Torneos,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10424,05/07/2025,Consultoría Flores S.A. de C.V.,Contacto,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10425,05/07/2025,Artesanías Rosa Pérez,Artesanos,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10426,05/07/2025,Inmobiliaria Flores,Bienes y raíces,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10427,05/07/2025,Inmobiliaria Hernández,Bienes y raíces,Jalisco,Guadalajara,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10428,06/07/2025,Inmobiliaria Pérez,Bienes y raíces,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10429,07/07/2025,Estudio García S.A. de C.V.,Contacto,Estado de México,Toluca,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10430,08/07/2025,Comercializadora García S.A. de C.V.,Negocios,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10431,10/07/2025,Servicios Martínez S.A. de C.V.,Contacto,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10432,10/07/2025,Boutique Cruz S.A. de C.V.,Torneos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10433,11/07/2025,Agencia García S.A. de C.V.,Entrevistas,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10434,11/07/2025,Boutique Hernández S.A. de C.V.,Mapa,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10435,11/07/2025,Servicios Ramírez S.A. de C.V.,Directorio,Jalisco,Guadalajara,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10436,12/07/2025,Grupo López S.A. de C.V.,Mapa,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10437,13/07/2025,Grupo García S.A. de C.V.,Directorio,Puebla,Puebla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10438,14/07/2025,Estudio Cruz S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10439,15/07/2025,Taller González S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10440,15/07/2025,Estudio González S.A. de C.V.,Mapa,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10441,15/07/2025,Inmobiliaria Cruz,Bienes y raíces,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10442,16/07/2025,Inmobiliaria Flores,Bienes y raíces,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10443,18/07/2025,Inmobiliaria Martínez,Bienes y raíces,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,3,7500
+VTA-10444,19/07/2025,Taller Pérez S.A. de C.V.,Negocios,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10445,19/07/2025,Servicios González S.A. de C.V.,Negocios,Estado de México,Toluca,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10446,20/07/2025,Ecoturismo Hernández,Turismo,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10447,22/07/2025,Comercializadora López S.A. de C.V.,Mapa,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10448,24/07/2025,Inmobiliaria González,Bienes y raíces,Puebla,Puebla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10449,25/07/2025,Restaurante Pérez S.A. de C.V.,Mapa,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10450,25/07/2025,Taller Cruz S.A. de C.V.,Contacto,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10451,26/07/2025,Hotel Ramírez S.A. de C.V.,Torneos,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10452,27/07/2025,Boutique Cruz S.A. de C.V.,Negocios,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10453,27/07/2025,Inmobiliaria González,Bienes y raíces,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10454,29/07/2025,Tours Hernández,Turismo,CDMX,Ciudad de México,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10455,29/07/2025,Artesanías Pedro López,Artesanos,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10456,30/07/2025,Servicios Ramírez S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10457,30/07/2025,Agencia Ramírez S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10458,02/08/2025,Boutique Sánchez S.A. de C.V.,Contacto,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10459,03/08/2025,Artesanías Antonio Cruz,Artesanos,Puebla,Puebla,Apartado en negocio,Tarjeta de Débito,300,3,900
+VTA-10460,05/08/2025,Hotel Ramírez S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,3,7500
+VTA-10461,06/08/2025,Grupo Martínez S.A. de C.V.,Contacto,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10462,06/08/2025,Artesanías María Martínez,Artesanos,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10463,06/08/2025,Agencia Sánchez S.A. de C.V.,Torneos,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10464,07/08/2025,Inmobiliaria Ramírez,Bienes y raíces,Nuevo León,Monterrey,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10465,08/08/2025,Artesanías Guadalupe Pérez,Artesanos,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10466,09/08/2025,Hotel Cruz,Turismo,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10467,09/08/2025,Inmobiliaria Cruz,Bienes y raíces,Puebla,Puebla,Apartado en negocio,Tarjeta de Débito,300,3,900
+VTA-10468,13/08/2025,Grupo Cruz S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10469,13/08/2025,Consultoría González S.A. de C.V.,Torneos,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10470,14/08/2025,Hotel López S.A. de C.V.,Contacto,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10471,14/08/2025,Artesanías Guadalupe Martínez,Artesanos,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10472,15/08/2025,Inmobiliaria Flores,Bienes y raíces,Puebla,Puebla,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10473,15/08/2025,Tours Sánchez,Turismo,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10474,18/08/2025,Restaurante González S.A. de C.V.,Directorio,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10475,18/08/2025,Servicios López S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10476,20/08/2025,Artesanías Juana Pérez,Artesanos,Estado de México,Toluca,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10477,23/08/2025,Restaurante García S.A. de C.V.,Contacto,Tamaulipas,Tampico,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10478,24/08/2025,Artesanías Rosa Martínez,Artesanos,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10479,24/08/2025,Estudio Cruz S.A. de C.V.,Negocios,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10480,24/08/2025,Hotel Pérez S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10481,24/08/2025,Agencia Flores S.A. de C.V.,Negocios,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10482,24/08/2025,Comercializadora Ramírez S.A. de C.V.,Mapa,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10483,24/08/2025,Boutique Flores S.A. de C.V.,Directorio,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10484,25/08/2025,Restaurante Ramírez S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10485,25/08/2025,Artesanías Juan Cruz,Artesanos,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10486,25/08/2025,Estudio Pérez S.A. de C.V.,Torneos,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10487,26/08/2025,Artesanías Juana Cruz,Artesanos,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10488,27/08/2025,Boutique López S.A. de C.V.,Contacto,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10489,28/08/2025,Comercializadora López S.A. de C.V.,Mapa,Nuevo León,Monterrey,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10490,29/08/2025,Ecoturismo Martínez,Turismo,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10491,30/08/2025,Hotel Cruz,Turismo,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10492,30/08/2025,Boutique Flores S.A. de C.V.,Directorio,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10493,03/09/2025,Inmobiliaria González,Bienes y raíces,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10494,03/09/2025,Hotel Cruz S.A. de C.V.,Contacto,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10495,04/09/2025,Artesanías María Hernández,Artesanos,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10496,04/09/2025,Agencia Ramírez S.A. de C.V.,Negocios,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10497,08/09/2025,Inmobiliaria Flores,Bienes y raíces,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10498,10/09/2025,Estudio Cruz S.A. de C.V.,Entrevistas,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10499,10/09/2025,Inmobiliaria Cruz,Bienes y raíces,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10500,11/09/2025,Restaurante Ramírez S.A. de C.V.,Torneos,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10501,13/09/2025,Artesanías Juan García,Artesanos,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10502,13/09/2025,Taller Flores S.A. de C.V.,Directorio,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,3,900
+VTA-10503,13/09/2025,Tours Cruz,Turismo,Puebla,Puebla,Apartado en negocio,Tarjeta de Débito,300,3,900
+VTA-10504,14/09/2025,Estudio González S.A. de C.V.,Negocios,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10505,14/09/2025,Comercializadora González S.A. de C.V.,Entrevistas,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,3,900
+VTA-10506,15/09/2025,Consultoría Cruz S.A. de C.V.,Mapa,Estado de México,Toluca,Banner en pantalla de inicio,Tarjeta de Débito,3000,2,6000
+VTA-10507,15/09/2025,Restaurante Cruz S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10508,17/09/2025,Estudio Pérez S.A. de C.V.,Contacto,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10509,17/09/2025,Taller Ramírez S.A. de C.V.,Entrevistas,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10510,18/09/2025,Comercializadora Ramírez S.A. de C.V.,Directorio,Estado de México,Toluca,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10511,19/09/2025,Restaurante Flores S.A. de C.V.,Torneos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10512,19/09/2025,Inmobiliaria Cruz,Bienes y raíces,CDMX,Ciudad de México,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10513,20/09/2025,Servicios Flores S.A. de C.V.,Contacto,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10514,21/09/2025,Agencia Pérez S.A. de C.V.,Negocios,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10515,21/09/2025,Comercializadora Sánchez S.A. de C.V.,Entrevistas,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Débito,2500,3,7500
+VTA-10516,21/09/2025,Grupo Hernández S.A. de C.V.,Directorio,Puebla,Puebla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10517,21/09/2025,Estudio Flores S.A. de C.V.,Contacto,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10518,22/09/2025,Restaurante Martínez,Turismo,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10519,23/09/2025,Artesanías José González,Artesanos,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10520,25/09/2025,Artesanías Margarita Flores,Artesanos,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10521,26/09/2025,Artesanías Antonio Martínez,Artesanos,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10522,27/09/2025,Consultoría Flores S.A. de C.V.,Mapa,Veracruz,Papantla,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10523,29/09/2025,Boutique Hernández S.A. de C.V.,Mapa,Tamaulipas,Tampico,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10524,29/09/2025,Restaurante Ramírez S.A. de C.V.,Directorio,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10525,30/09/2025,Restaurante Ramírez S.A. de C.V.,Negocios,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10526,04/10/2025,Restaurante López S.A. de C.V.,Directorio,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10527,04/10/2025,Consultoría Sánchez S.A. de C.V.,Entrevistas,Puebla,Puebla,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10528,04/10/2025,Servicios González S.A. de C.V.,Mapa,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10529,05/10/2025,Hotel López S.A. de C.V.,Directorio,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10530,05/10/2025,Estudio Martínez S.A. de C.V.,Contacto,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10531,05/10/2025,Taller López S.A. de C.V.,Directorio,Nuevo León,Monterrey,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10532,06/10/2025,Estudio Hernández S.A. de C.V.,Negocios,Estado de México,Toluca,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10533,07/10/2025,Artesanías Juan Pérez,Artesanos,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10534,07/10/2025,Tours Flores,Turismo,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10535,07/10/2025,Estudio Sánchez S.A. de C.V.,Mapa,Querétaro,Querétaro,Micrositio corporativo,Tarjeta de Crédito,2500,3,7500
+VTA-10536,07/10/2025,Agencia Hernández S.A. de C.V.,Entrevistas,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10537,08/10/2025,Consultoría García S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10538,08/10/2025,Taller Ramírez S.A. de C.V.,Negocios,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10539,08/10/2025,Inmobiliaria Ramírez,Bienes y raíces,Tamaulipas,Tampico,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10540,08/10/2025,Servicios López S.A. de C.V.,Entrevistas,Puebla,Puebla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10541,10/10/2025,Restaurante Hernández,Turismo,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10542,10/10/2025,Restaurante Ramírez S.A. de C.V.,Contacto,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10543,11/10/2025,Comercializadora González S.A. de C.V.,Entrevistas,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10544,12/10/2025,Servicios Martínez S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,3,7500
+VTA-10545,13/10/2025,Boutique Martínez S.A. de C.V.,Contacto,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10546,13/10/2025,Comercializadora Martínez S.A. de C.V.,Contacto,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10547,13/10/2025,Consultoría García S.A. de C.V.,Directorio,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10548,15/10/2025,Hotel Hernández S.A. de C.V.,Entrevistas,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10549,15/10/2025,Hotel Flores S.A. de C.V.,Negocios,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10550,16/10/2025,Tours Martínez,Turismo,CDMX,Ciudad de México,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10551,16/10/2025,Artesanías Francisco Martínez,Artesanos,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10552,18/10/2025,Boutique Ramírez S.A. de C.V.,Directorio,Puebla,Puebla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10553,19/10/2025,Inmobiliaria Flores,Bienes y raíces,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10554,20/10/2025,Grupo Cruz S.A. de C.V.,Contacto,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10555,20/10/2025,Taller Cruz S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10556,21/10/2025,Agencia García S.A. de C.V.,Contacto,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10557,21/10/2025,Hotel Cruz,Turismo,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10558,21/10/2025,Servicios González S.A. de C.V.,Entrevistas,Tamaulipas,Tampico,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10559,21/10/2025,Restaurante Cruz,Turismo,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10560,23/10/2025,Taller Flores S.A. de C.V.,Torneos,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10561,23/10/2025,Hotel Martínez,Turismo,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10562,25/10/2025,Restaurante Martínez S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10563,27/10/2025,Grupo López S.A. de C.V.,Torneos,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10564,27/10/2025,Boutique Ramírez S.A. de C.V.,Entrevistas,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10565,27/10/2025,Estudio Cruz S.A. de C.V.,Torneos,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10566,28/10/2025,Comercializadora Martínez S.A. de C.V.,Mapa,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10567,28/10/2025,Servicios Hernández S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10568,31/10/2025,Consultoría Sánchez S.A. de C.V.,Mapa,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10569,02/11/2025,Artesanías Juan González,Artesanos,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10570,03/11/2025,Grupo Ramírez S.A. de C.V.,Torneos,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10571,03/11/2025,Boutique Flores S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10572,04/11/2025,Boutique González S.A. de C.V.,Entrevistas,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10573,05/11/2025,Taller Martínez S.A. de C.V.,Negocios,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10574,06/11/2025,Comercializadora Flores S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10575,08/11/2025,Comercializadora López S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10576,08/11/2025,Agencia Pérez S.A. de C.V.,Directorio,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10577,08/11/2025,Artesanías María García,Artesanos,Jalisco,Guadalajara,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10578,09/11/2025,Restaurante Ramírez,Turismo,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10579,09/11/2025,Boutique García S.A. de C.V.,Negocios,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10580,10/11/2025,Restaurante Flores S.A. de C.V.,Entrevistas,Nuevo León,Monterrey,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10581,11/11/2025,Taller Sánchez S.A. de C.V.,Torneos,Tamaulipas,Tampico,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10582,12/11/2025,Servicios Ramírez S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10583,13/11/2025,Inmobiliaria Martínez,Bienes y raíces,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10584,13/11/2025,Agencia Cruz S.A. de C.V.,Mapa,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Crédito,3000,2,6000
+VTA-10585,14/11/2025,Hotel Flores S.A. de C.V.,Contacto,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10586,14/11/2025,Restaurante Cruz S.A. de C.V.,Negocios,Estado de México,Toluca,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10587,15/11/2025,Estudio Martínez S.A. de C.V.,Mapa,Jalisco,Guadalajara,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10588,16/11/2025,Consultoría Flores S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Débito,3000,2,6000
+VTA-10589,17/11/2025,Hotel Pérez,Turismo,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10590,17/11/2025,Taller Pérez S.A. de C.V.,Negocios,Estado de México,Toluca,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10591,19/11/2025,Restaurante López S.A. de C.V.,Mapa,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10592,19/11/2025,Ecoturismo Flores,Turismo,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10593,19/11/2025,Hotel García S.A. de C.V.,Directorio,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10594,20/11/2025,Restaurante Martínez,Turismo,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10595,20/11/2025,Hotel García S.A. de C.V.,Mapa,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10596,20/11/2025,Artesanías José Ramírez,Artesanos,Nuevo León,Monterrey,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10597,21/11/2025,Grupo García S.A. de C.V.,Contacto,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10598,22/11/2025,Agencia Martínez S.A. de C.V.,Negocios,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10599,22/11/2025,Agencia Pérez S.A. de C.V.,Mapa,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10600,23/11/2025,Inmobiliaria López,Bienes y raíces,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10601,25/11/2025,Artesanías Juan Cruz,Artesanos,Tamaulipas,Tampico,Banner en pantalla de inicio,Tarjeta de Crédito,3000,2,6000
+VTA-10602,25/11/2025,Estudio Cruz S.A. de C.V.,Entrevistas,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10603,28/11/2025,Restaurante López S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10604,28/11/2025,Estudio Flores S.A. de C.V.,Torneos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10605,28/11/2025,Grupo García S.A. de C.V.,Entrevistas,Tamaulipas,Tampico,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10606,28/11/2025,Servicios Ramírez S.A. de C.V.,Negocios,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10607,28/11/2025,Boutique Martínez S.A. de C.V.,Directorio,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10608,30/11/2025,Estudio Sánchez S.A. de C.V.,Contacto,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10609,30/11/2025,Hotel Cruz S.A. de C.V.,Contacto,CDMX,Ciudad de México,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10610,30/11/2025,Restaurante Cruz,Turismo,Estado de México,Toluca,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10611,01/12/2025,Hotel Sánchez S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10612,02/12/2025,Estudio García S.A. de C.V.,Entrevistas,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10613,02/12/2025,Taller Ramírez S.A. de C.V.,Torneos,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10614,06/12/2025,Restaurante Ramírez,Turismo,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10615,09/12/2025,Taller Ramírez S.A. de C.V.,Contacto,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10616,09/12/2025,Inmobiliaria Martínez,Bienes y raíces,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10617,10/12/2025,Comercializadora Ramírez S.A. de C.V.,Directorio,CDMX,Ciudad de México,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10618,11/12/2025,Artesanías Margarita Pérez,Artesanos,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Débito,3000,2,6000
+VTA-10619,11/12/2025,Restaurante Ramírez,Turismo,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10620,11/12/2025,Tours Hernández,Turismo,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10621,11/12/2025,Restaurante Sánchez S.A. de C.V.,Entrevistas,Estado de México,Toluca,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10622,12/12/2025,Boutique González S.A. de C.V.,Mapa,CDMX,Ciudad de México,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10623,13/12/2025,Grupo González S.A. de C.V.,Torneos,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10624,13/12/2025,Comercializadora García S.A. de C.V.,Contacto,Jalisco,Guadalajara,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10625,14/12/2025,Artesanías Margarita González,Artesanos,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10626,14/12/2025,Taller López S.A. de C.V.,Directorio,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10627,14/12/2025,Boutique Cruz S.A. de C.V.,Negocios,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10628,15/12/2025,Boutique Cruz S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10629,16/12/2025,Taller Ramírez S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10630,19/12/2025,Taller Martínez S.A. de C.V.,Torneos,Veracruz,Papantla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10631,20/12/2025,Hotel Martínez S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10632,20/12/2025,Inmobiliaria Sánchez,Bienes y raíces,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10633,25/12/2025,Inmobiliaria Ramírez,Bienes y raíces,Nuevo León,Monterrey,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10634,26/12/2025,Inmobiliaria Sánchez,Bienes y raíces,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10635,28/12/2025,Ecoturismo Ramírez,Turismo,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10636,30/12/2025,Inmobiliaria Sánchez,Bienes y raíces,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10637,31/12/2025,Comercializadora García S.A. de C.V.,Negocios,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10638,31/12/2025,Restaurante Flores S.A. de C.V.,Contacto,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10639,01/01/2026,Grupo Hernández S.A. de C.V.,Contacto,Estado de México,Toluca,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10640,01/01/2026,Servicios Flores S.A. de C.V.,Entrevistas,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,3,900
+VTA-10641,02/01/2026,Restaurante González S.A. de C.V.,Contacto,Tamaulipas,Tampico,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10642,02/01/2026,Boutique Cruz S.A. de C.V.,Contacto,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10643,02/01/2026,Servicios Cruz S.A. de C.V.,Directorio,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10644,03/01/2026,Grupo García S.A. de C.V.,Torneos,CDMX,Ciudad de México,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10645,04/01/2026,Agencia López S.A. de C.V.,Contacto,Tamaulipas,Tampico,Micrositio corporativo,Tarjeta de Débito,2500,3,7500
+VTA-10646,04/01/2026,Hotel Flores S.A. de C.V.,Torneos,Tamaulipas,Tampico,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10647,06/01/2026,Artesanías Margarita Martínez,Artesanos,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10648,06/01/2026,Boutique Cruz S.A. de C.V.,Directorio,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10649,09/01/2026,Hotel González S.A. de C.V.,Directorio,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10650,10/01/2026,Servicios Ramírez S.A. de C.V.,Negocios,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10651,12/01/2026,Tours Sánchez,Turismo,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10652,12/01/2026,Inmobiliaria Hernández,Bienes y raíces,Nuevo León,Monterrey,Banner en pantalla de inicio,Tarjeta de Crédito,3000,2,6000
+VTA-10653,13/01/2026,Estudio Ramírez S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,3,900
+VTA-10654,15/01/2026,Artesanías María López,Artesanos,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10655,16/01/2026,Boutique López S.A. de C.V.,Mapa,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10656,17/01/2026,Inmobiliaria Cruz,Bienes y raíces,CDMX,Ciudad de México,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10657,18/01/2026,Artesanías Rosa Martínez,Artesanos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10658,20/01/2026,Restaurante López S.A. de C.V.,Negocios,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10659,23/01/2026,Estudio Pérez S.A. de C.V.,Entrevistas,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10660,24/01/2026,Taller González S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Débito,3000,2,6000
+VTA-10661,24/01/2026,Hotel Martínez,Turismo,Jalisco,Guadalajara,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10662,26/01/2026,Inmobiliaria Martínez,Bienes y raíces,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10663,26/01/2026,Hotel Pérez S.A. de C.V.,Mapa,Nuevo León,Monterrey,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10664,26/01/2026,Restaurante López S.A. de C.V.,Negocios,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10665,26/01/2026,Inmobiliaria Sánchez,Bienes y raíces,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10666,28/01/2026,Hotel Cruz S.A. de C.V.,Contacto,Nuevo León,Monterrey,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10667,28/01/2026,Artesanías Margarita Pérez,Artesanos,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10668,29/01/2026,Inmobiliaria Hernández,Bienes y raíces,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10669,29/01/2026,Tours Ramírez,Turismo,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10670,31/01/2026,Restaurante González,Turismo,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10671,01/02/2026,Taller Ramírez S.A. de C.V.,Contacto,Nuevo León,Monterrey,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10672,01/02/2026,Servicios Hernández S.A. de C.V.,Mapa,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10673,01/02/2026,Taller Flores S.A. de C.V.,Negocios,Querétaro,Querétaro,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10674,01/02/2026,Tours Cruz,Turismo,Estado de México,Toluca,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10675,02/02/2026,Grupo Flores S.A. de C.V.,Negocios,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10676,03/02/2026,Restaurante García,Turismo,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10677,03/02/2026,Agencia Hernández S.A. de C.V.,Entrevistas,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10678,03/02/2026,Restaurante López S.A. de C.V.,Contacto,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10679,03/02/2026,Restaurante Ramírez S.A. de C.V.,Entrevistas,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10680,04/02/2026,Agencia Flores S.A. de C.V.,Directorio,CDMX,Ciudad de México,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10681,04/02/2026,Boutique Ramírez S.A. de C.V.,Contacto,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10682,04/02/2026,Restaurante Martínez S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10683,04/02/2026,Grupo Cruz S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10684,05/02/2026,Grupo Sánchez S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10685,05/02/2026,Consultoría García S.A. de C.V.,Directorio,Puebla,Puebla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10686,07/02/2026,Estudio López S.A. de C.V.,Negocios,Puebla,Puebla,Banner en pantalla de inicio,Tarjeta de Débito,3000,2,6000
+VTA-10687,07/02/2026,Inmobiliaria Sánchez,Bienes y raíces,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10688,08/02/2026,Restaurante Pérez S.A. de C.V.,Contacto,Nuevo León,Monterrey,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10689,10/02/2026,Taller Martínez S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10690,10/02/2026,Hotel Ramírez S.A. de C.V.,Contacto,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10691,10/02/2026,Consultoría García S.A. de C.V.,Negocios,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Débito,2500,3,7500
+VTA-10692,11/02/2026,Boutique Flores S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10693,13/02/2026,Estudio Cruz S.A. de C.V.,Entrevistas,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10694,13/02/2026,Artesanías José López,Artesanos,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10695,14/02/2026,Agencia Flores S.A. de C.V.,Torneos,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Débito,300,3,900
+VTA-10696,15/02/2026,Artesanías Juan González,Artesanos,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10697,15/02/2026,Agencia Martínez S.A. de C.V.,Torneos,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10698,16/02/2026,Artesanías Margarita Pérez,Artesanos,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,3,900
+VTA-10699,17/02/2026,Artesanías Juan Flores,Artesanos,Veracruz,Papantla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10700,17/02/2026,Servicios Ramírez S.A. de C.V.,Contacto,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10701,18/02/2026,Consultoría Sánchez S.A. de C.V.,Mapa,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10702,18/02/2026,Inmobiliaria López,Bienes y raíces,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10703,18/02/2026,Hotel García S.A. de C.V.,Torneos,Querétaro,Querétaro,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10704,19/02/2026,Estudio Flores S.A. de C.V.,Directorio,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10705,19/02/2026,Boutique Pérez S.A. de C.V.,Contacto,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10706,19/02/2026,Boutique González S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10707,20/02/2026,Agencia Cruz S.A. de C.V.,Directorio,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10708,21/02/2026,Inmobiliaria López,Bienes y raíces,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10709,21/02/2026,Servicios García S.A. de C.V.,Torneos,CDMX,Ciudad de México,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10710,22/02/2026,Restaurante Martínez S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,3,900
+VTA-10711,22/02/2026,Hotel Pérez S.A. de C.V.,Entrevistas,Veracruz,Papantla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10712,24/02/2026,Artesanías Juan Flores,Artesanos,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10713,25/02/2026,Taller López S.A. de C.V.,Directorio,Puebla,Puebla,Apartado en negocio,Tarjeta de Crédito,300,3,900
+VTA-10714,26/02/2026,Inmobiliaria López,Bienes y raíces,Nuevo León,Monterrey,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10715,26/02/2026,Taller Martínez S.A. de C.V.,Negocios,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10716,26/02/2026,Restaurante Cruz,Turismo,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10717,28/02/2026,Inmobiliaria Flores,Bienes y raíces,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10718,01/03/2026,Inmobiliaria Flores,Bienes y raíces,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10719,01/03/2026,Artesanías Margarita Flores,Artesanos,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10720,02/03/2026,Ecoturismo Flores,Turismo,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10721,03/03/2026,Estudio Pérez S.A. de C.V.,Contacto,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10722,04/03/2026,Grupo González S.A. de C.V.,Contacto,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10723,04/03/2026,Taller Flores S.A. de C.V.,Entrevistas,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10724,06/03/2026,Taller López S.A. de C.V.,Directorio,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10725,07/03/2026,Estudio Martínez S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10726,07/03/2026,Restaurante López S.A. de C.V.,Entrevistas,Puebla,Puebla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10727,08/03/2026,Artesanías Francisco López,Artesanos,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10728,13/03/2026,Grupo Cruz S.A. de C.V.,Contacto,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10729,13/03/2026,Inmobiliaria Flores,Bienes y raíces,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10730,13/03/2026,Comercializadora González S.A. de C.V.,Torneos,Puebla,Puebla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10731,14/03/2026,Agencia Sánchez S.A. de C.V.,Mapa,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10732,14/03/2026,Consultoría Ramírez S.A. de C.V.,Negocios,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10733,15/03/2026,Taller Cruz S.A. de C.V.,Negocios,Jalisco,Guadalajara,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10734,16/03/2026,Boutique Flores S.A. de C.V.,Entrevistas,Veracruz,Papantla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10735,16/03/2026,Inmobiliaria Flores,Bienes y raíces,Jalisco,Guadalajara,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10736,17/03/2026,Inmobiliaria González,Bienes y raíces,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10737,17/03/2026,Agencia González S.A. de C.V.,Contacto,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10738,18/03/2026,Grupo Hernández S.A. de C.V.,Directorio,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10739,19/03/2026,Hotel Hernández,Turismo,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10740,20/03/2026,Comercializadora Flores S.A. de C.V.,Entrevistas,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10741,21/03/2026,Inmobiliaria Cruz,Bienes y raíces,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,3,7500
+VTA-10742,21/03/2026,Inmobiliaria Sánchez,Bienes y raíces,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10743,22/03/2026,Restaurante Pérez,Turismo,Querétaro,Querétaro,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10744,22/03/2026,Hotel Pérez S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10745,22/03/2026,Hotel Sánchez,Turismo,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10746,26/03/2026,Estudio Pérez S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10747,26/03/2026,Estudio García S.A. de C.V.,Negocios,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10748,27/03/2026,Agencia López S.A. de C.V.,Contacto,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10749,27/03/2026,Servicios Martínez S.A. de C.V.,Entrevistas,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10750,28/03/2026,Agencia González S.A. de C.V.,Torneos,Querétaro,Querétaro,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10751,30/03/2026,Inmobiliaria Pérez,Bienes y raíces,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10752,30/03/2026,Consultoría Ramírez S.A. de C.V.,Directorio,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10753,30/03/2026,Comercializadora González S.A. de C.V.,Contacto,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10754,01/04/2026,Comercializadora Martínez S.A. de C.V.,Mapa,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10755,02/04/2026,Hotel González,Turismo,Nuevo León,Monterrey,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10756,02/04/2026,Servicios Sánchez S.A. de C.V.,Contacto,Tamaulipas,Tampico,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10757,03/04/2026,Servicios González S.A. de C.V.,Directorio,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10758,03/04/2026,Restaurante Flores S.A. de C.V.,Torneos,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10759,03/04/2026,Servicios Ramírez S.A. de C.V.,Negocios,Jalisco,Guadalajara,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10760,03/04/2026,Taller Ramírez S.A. de C.V.,Negocios,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10761,04/04/2026,Tours García,Turismo,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10762,06/04/2026,Hotel Cruz S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10763,07/04/2026,Servicios Cruz S.A. de C.V.,Contacto,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10764,09/04/2026,Estudio López S.A. de C.V.,Directorio,Puebla,Puebla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10765,10/04/2026,Grupo Flores S.A. de C.V.,Torneos,Nuevo León,Monterrey,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10766,11/04/2026,Grupo Hernández S.A. de C.V.,Torneos,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10767,12/04/2026,Taller Sánchez S.A. de C.V.,Entrevistas,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10768,13/04/2026,Consultoría Flores S.A. de C.V.,Mapa,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10769,13/04/2026,Hotel Pérez S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10770,14/04/2026,Servicios López S.A. de C.V.,Negocios,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10771,14/04/2026,Servicios Cruz S.A. de C.V.,Entrevistas,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10772,14/04/2026,Consultoría Hernández S.A. de C.V.,Entrevistas,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10773,16/04/2026,Hotel Martínez S.A. de C.V.,Negocios,Tamaulipas,Tampico,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10774,16/04/2026,Artesanías Guadalupe García,Artesanos,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10775,17/04/2026,Servicios Martínez S.A. de C.V.,Negocios,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10776,18/04/2026,Taller Sánchez S.A. de C.V.,Torneos,Jalisco,Guadalajara,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10777,19/04/2026,Ecoturismo López,Turismo,Estado de México,Toluca,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10778,20/04/2026,Agencia Flores S.A. de C.V.,Directorio,Jalisco,Guadalajara,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10779,23/04/2026,Servicios García S.A. de C.V.,Negocios,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10780,23/04/2026,Inmobiliaria Martínez,Bienes y raíces,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10781,26/04/2026,Artesanías Rosa Pérez,Artesanos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10782,27/04/2026,Restaurante Pérez S.A. de C.V.,Contacto,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10783,27/04/2026,Inmobiliaria Pérez,Bienes y raíces,Tamaulipas,Tampico,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10784,28/04/2026,Comercializadora Pérez S.A. de C.V.,Directorio,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10785,29/04/2026,Artesanías Juan García,Artesanos,Estado de México,Toluca,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10786,29/04/2026,Hotel Hernández S.A. de C.V.,Mapa,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10787,30/04/2026,Comercializadora Ramírez S.A. de C.V.,Directorio,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10788,01/05/2026,Agencia García S.A. de C.V.,Mapa,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10789,03/05/2026,Artesanías Margarita Pérez,Artesanos,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10790,04/05/2026,Artesanías Guadalupe Flores,Artesanos,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10791,05/05/2026,Inmobiliaria López,Bienes y raíces,Estado de México,Toluca,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10792,05/05/2026,Artesanías Pedro Pérez,Artesanos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10793,06/05/2026,Servicios Martínez S.A. de C.V.,Directorio,Jalisco,Guadalajara,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10794,07/05/2026,Restaurante González,Turismo,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10795,09/05/2026,Servicios Sánchez S.A. de C.V.,Directorio,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,3,900
+VTA-10796,11/05/2026,Estudio González S.A. de C.V.,Mapa,Nuevo León,Monterrey,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10797,12/05/2026,Servicios García S.A. de C.V.,Directorio,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10798,12/05/2026,Inmobiliaria Hernández,Bienes y raíces,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10799,13/05/2026,Agencia Sánchez S.A. de C.V.,Mapa,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10800,13/05/2026,Restaurante López,Turismo,Tamaulipas,Tampico,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10801,13/05/2026,Restaurante Hernández S.A. de C.V.,Directorio,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10802,15/05/2026,Restaurante Martínez,Turismo,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,3,7500
+VTA-10803,15/05/2026,Restaurante López S.A. de C.V.,Directorio,CDMX,Ciudad de México,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10804,17/05/2026,Restaurante Ramírez S.A. de C.V.,Negocios,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10805,17/05/2026,Servicios González S.A. de C.V.,Contacto,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10806,18/05/2026,Grupo Cruz S.A. de C.V.,Torneos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10807,19/05/2026,Grupo Cruz S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10808,19/05/2026,Restaurante Pérez,Turismo,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10809,21/05/2026,Artesanías Francisco Martínez,Artesanos,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10810,21/05/2026,Hotel García S.A. de C.V.,Contacto,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10811,23/05/2026,Artesanías Juan González,Artesanos,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10812,24/05/2026,Boutique González S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10813,24/05/2026,Inmobiliaria Ramírez,Bienes y raíces,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10814,26/05/2026,Boutique López S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10815,26/05/2026,Restaurante Flores S.A. de C.V.,Negocios,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10816,28/05/2026,Inmobiliaria García,Bienes y raíces,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Débito,3000,2,6000
+VTA-10817,28/05/2026,Boutique Ramírez S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10818,28/05/2026,Restaurante Cruz S.A. de C.V.,Entrevistas,Tamaulipas,Tampico,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10819,29/05/2026,Consultoría López S.A. de C.V.,Negocios,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10820,30/05/2026,Servicios Flores S.A. de C.V.,Negocios,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10821,30/05/2026,Taller Flores S.A. de C.V.,Negocios,CDMX,Ciudad de México,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10822,01/06/2026,Artesanías Francisco Flores,Artesanos,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10823,01/06/2026,Inmobiliaria Cruz,Bienes y raíces,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10824,02/06/2026,Consultoría Pérez S.A. de C.V.,Mapa,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10825,03/06/2026,Servicios López S.A. de C.V.,Entrevistas,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10826,03/06/2026,Servicios López S.A. de C.V.,Torneos,Querétaro,Querétaro,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10827,05/06/2026,Servicios Cruz S.A. de C.V.,Torneos,Nuevo León,Monterrey,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10828,06/06/2026,Restaurante Martínez S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10829,06/06/2026,Artesanías María García,Artesanos,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10830,07/06/2026,Taller Hernández S.A. de C.V.,Entrevistas,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10831,07/06/2026,Boutique López S.A. de C.V.,Negocios,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10832,09/06/2026,Grupo Martínez S.A. de C.V.,Entrevistas,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10833,09/06/2026,Restaurante González S.A. de C.V.,Entrevistas,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10834,09/06/2026,Hotel Hernández S.A. de C.V.,Contacto,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10835,10/06/2026,Servicios Hernández S.A. de C.V.,Mapa,Puebla,Puebla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10836,11/06/2026,Artesanías María Sánchez,Artesanos,Nuevo León,Monterrey,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10837,11/06/2026,Inmobiliaria Pérez,Bienes y raíces,Estado de México,Toluca,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10838,11/06/2026,Hotel Sánchez S.A. de C.V.,Directorio,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10839,11/06/2026,Boutique Sánchez S.A. de C.V.,Contacto,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10840,12/06/2026,Artesanías Margarita Hernández,Artesanos,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Débito,3000,3,9000
+VTA-10841,12/06/2026,Grupo Martínez S.A. de C.V.,Entrevistas,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10842,14/06/2026,Restaurante Sánchez S.A. de C.V.,Torneos,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10843,14/06/2026,Consultoría Cruz S.A. de C.V.,Entrevistas,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10844,15/06/2026,Inmobiliaria Martínez,Bienes y raíces,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10845,15/06/2026,Boutique Martínez S.A. de C.V.,Directorio,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10846,16/06/2026,Grupo Hernández S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10847,16/06/2026,Boutique Sánchez S.A. de C.V.,Contacto,Puebla,Puebla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10848,17/06/2026,Inmobiliaria García,Bienes y raíces,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10849,17/06/2026,Estudio Sánchez S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Débito,3000,3,9000
+VTA-10850,17/06/2026,Restaurante Sánchez S.A. de C.V.,Mapa,Tamaulipas,Tampico,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10851,17/06/2026,Consultoría Sánchez S.A. de C.V.,Directorio,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10852,18/06/2026,Consultoría Pérez S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10853,18/06/2026,Restaurante Sánchez,Turismo,Veracruz,Papantla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10854,19/06/2026,Ecoturismo Martínez,Turismo,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10855,19/06/2026,Consultoría Sánchez S.A. de C.V.,Torneos,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Crédito,300,3,900
+VTA-10856,20/06/2026,Restaurante Sánchez S.A. de C.V.,Directorio,Puebla,Puebla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10857,21/06/2026,Servicios Pérez S.A. de C.V.,Negocios,Jalisco,Guadalajara,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10858,23/06/2026,Taller López S.A. de C.V.,Contacto,CDMX,Ciudad de México,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10859,23/06/2026,Estudio Ramírez S.A. de C.V.,Mapa,Tamaulipas,Tampico,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10860,24/06/2026,Artesanías Antonio Martínez,Artesanos,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10861,25/06/2026,Artesanías Pedro Martínez,Artesanos,Veracruz,Papantla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10862,25/06/2026,Taller Sánchez S.A. de C.V.,Contacto,Tamaulipas,Tampico,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10863,27/06/2026,Restaurante Martínez S.A. de C.V.,Mapa,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10864,27/06/2026,Taller Ramírez S.A. de C.V.,Torneos,Veracruz,Papantla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10865,28/06/2026,Inmobiliaria Flores,Bienes y raíces,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10866,28/06/2026,Restaurante Pérez S.A. de C.V.,Torneos,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10867,30/06/2026,Artesanías Juan Pérez,Artesanos,Nuevo León,Monterrey,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10868,30/06/2026,Servicios García S.A. de C.V.,Directorio,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10869,01/07/2026,Grupo Sánchez S.A. de C.V.,Torneos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10870,02/07/2026,Artesanías Pedro García,Artesanos,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10871,03/07/2026,Inmobiliaria Pérez,Bienes y raíces,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10872,05/07/2026,Estudio González S.A. de C.V.,Negocios,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10873,05/07/2026,Consultoría López S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10874,06/07/2026,Ecoturismo González,Turismo,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10875,06/07/2026,Taller Cruz S.A. de C.V.,Mapa,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10876,08/07/2026,Comercializadora López S.A. de C.V.,Torneos,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10877,08/07/2026,Consultoría Flores S.A. de C.V.,Mapa,CDMX,Ciudad de México,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10878,09/07/2026,Comercializadora González S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10879,09/07/2026,Restaurante Pérez,Turismo,Querétaro,Querétaro,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10880,09/07/2026,Artesanías Margarita Pérez,Artesanos,Jalisco,Guadalajara,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10881,10/07/2026,Artesanías Antonio Hernández,Artesanos,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10882,12/07/2026,Restaurante Ramírez S.A. de C.V.,Contacto,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10883,14/07/2026,Agencia Pérez S.A. de C.V.,Mapa,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10884,14/07/2026,Consultoría Cruz S.A. de C.V.,Torneos,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10885,15/07/2026,Ecoturismo Martínez,Turismo,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10886,15/07/2026,Taller López S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10887,15/07/2026,Servicios González S.A. de C.V.,Torneos,Puebla,Puebla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10888,15/07/2026,Inmobiliaria Pérez,Bienes y raíces,CDMX,Ciudad de México,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10889,16/07/2026,Inmobiliaria Hernández,Bienes y raíces,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10890,18/07/2026,Servicios Sánchez S.A. de C.V.,Mapa,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10891,20/07/2026,Inmobiliaria López,Bienes y raíces,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10892,20/07/2026,Restaurante Sánchez S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10893,20/07/2026,Servicios Ramírez S.A. de C.V.,Mapa,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10894,20/07/2026,Agencia Martínez S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10895,21/07/2026,Hotel Pérez S.A. de C.V.,Negocios,Puebla,Puebla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10896,22/07/2026,Boutique García S.A. de C.V.,Negocios,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10897,23/07/2026,Hotel Martínez S.A. de C.V.,Entrevistas,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10898,24/07/2026,Agencia García S.A. de C.V.,Contacto,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10899,25/07/2026,Grupo López S.A. de C.V.,Torneos,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10900,26/07/2026,Inmobiliaria Pérez,Bienes y raíces,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10901,26/07/2026,Grupo Flores S.A. de C.V.,Entrevistas,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10902,27/07/2026,Boutique Flores S.A. de C.V.,Contacto,Nuevo León,Monterrey,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10903,30/07/2026,Artesanías Antonio Hernández,Artesanos,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10904,01/08/2026,Boutique Pérez S.A. de C.V.,Directorio,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10905,01/08/2026,Restaurante Pérez S.A. de C.V.,Directorio,CDMX,Ciudad de México,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10906,03/08/2026,Boutique Ramírez S.A. de C.V.,Contacto,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10907,04/08/2026,Inmobiliaria Sánchez,Bienes y raíces,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10908,04/08/2026,Artesanías Juan Ramírez,Artesanos,Jalisco,Guadalajara,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10909,05/08/2026,Artesanías Guadalupe Pérez,Artesanos,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10910,06/08/2026,Artesanías Francisco González,Artesanos,Puebla,Puebla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10911,06/08/2026,Comercializadora Sánchez S.A. de C.V.,Contacto,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10912,06/08/2026,Inmobiliaria Sánchez,Bienes y raíces,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10913,06/08/2026,Restaurante Hernández,Turismo,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10914,07/08/2026,Servicios Cruz S.A. de C.V.,Mapa,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10915,07/08/2026,Consultoría Flores S.A. de C.V.,Directorio,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10916,07/08/2026,Grupo Ramírez S.A. de C.V.,Torneos,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10917,08/08/2026,Consultoría Flores S.A. de C.V.,Entrevistas,Veracruz,Papantla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10918,08/08/2026,Inmobiliaria Ramírez,Bienes y raíces,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10919,09/08/2026,Grupo Pérez S.A. de C.V.,Contacto,Jalisco,Guadalajara,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10920,09/08/2026,Artesanías Rosa Ramírez,Artesanos,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10921,10/08/2026,Comercializadora Flores S.A. de C.V.,Directorio,Jalisco,Guadalajara,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10922,11/08/2026,Boutique Martínez S.A. de C.V.,Mapa,Puebla,Puebla,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10923,12/08/2026,Consultoría Ramírez S.A. de C.V.,Negocios,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10924,12/08/2026,Boutique Flores S.A. de C.V.,Contacto,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10925,16/08/2026,Artesanías Francisco García,Artesanos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10926,17/08/2026,Taller Cruz S.A. de C.V.,Directorio,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10927,17/08/2026,Hotel López S.A. de C.V.,Negocios,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10928,17/08/2026,Servicios Ramírez S.A. de C.V.,Negocios,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10929,18/08/2026,Grupo Hernández S.A. de C.V.,Negocios,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Débito,2500,2,5000
+VTA-10930,18/08/2026,Boutique García S.A. de C.V.,Torneos,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10931,19/08/2026,Boutique García S.A. de C.V.,Negocios,CDMX,Ciudad de México,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10932,19/08/2026,Hotel García,Turismo,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10933,20/08/2026,Comercializadora González S.A. de C.V.,Mapa,CDMX,Ciudad de México,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10934,22/08/2026,Grupo Cruz S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10935,23/08/2026,Inmobiliaria González,Bienes y raíces,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10936,23/08/2026,Boutique Sánchez S.A. de C.V.,Contacto,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10937,24/08/2026,Consultoría Pérez S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10938,24/08/2026,Restaurante Ramírez S.A. de C.V.,Entrevistas,Jalisco,Guadalajara,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10939,25/08/2026,Estudio González S.A. de C.V.,Negocios,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,2,600
+VTA-10940,25/08/2026,Agencia Ramírez S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10941,25/08/2026,Artesanías Juana Cruz,Artesanos,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10942,27/08/2026,Hotel Martínez S.A. de C.V.,Mapa,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10943,29/08/2026,Inmobiliaria Martínez,Bienes y raíces,Estado de México,Toluca,Micrositio corporativo,Tarjeta de Débito,2500,3,7500
+VTA-10944,30/08/2026,Inmobiliaria Sánchez,Bienes y raíces,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10945,30/08/2026,Taller Martínez S.A. de C.V.,Entrevistas,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10946,30/08/2026,Restaurante García S.A. de C.V.,Directorio,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Crédito,300,2,600
+VTA-10947,31/08/2026,Grupo Sánchez S.A. de C.V.,Contacto,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10948,31/08/2026,Boutique Sánchez S.A. de C.V.,Entrevistas,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10949,01/09/2026,Comercializadora Hernández S.A. de C.V.,Mapa,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10950,02/09/2026,Restaurante López S.A. de C.V.,Contacto,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10951,03/09/2026,Inmobiliaria Ramírez,Bienes y raíces,Querétaro,Querétaro,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10952,04/09/2026,Tours González,Turismo,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10953,05/09/2026,Inmobiliaria Flores,Bienes y raíces,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10954,05/09/2026,Restaurante Ramírez S.A. de C.V.,Torneos,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10955,05/09/2026,Inmobiliaria Flores,Bienes y raíces,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10956,06/09/2026,Artesanías Francisco Martínez,Artesanos,Puebla,Puebla,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10957,07/09/2026,Tours Ramírez,Turismo,Veracruz,Papantla,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10958,07/09/2026,Restaurante García,Turismo,Veracruz,Poza Rica,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10959,08/09/2026,Artesanías Pedro Flores,Artesanos,Veracruz,Cerro Azul,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10960,08/09/2026,Taller Hernández S.A. de C.V.,Contacto,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10961,08/09/2026,Taller Hernández S.A. de C.V.,Directorio,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10962,09/09/2026,Servicios Flores S.A. de C.V.,Negocios,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10963,09/09/2026,Agencia Hernández S.A. de C.V.,Torneos,Veracruz,Tuxpan,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10964,09/09/2026,Hotel Flores S.A. de C.V.,Contacto,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10965,10/09/2026,Ecoturismo Ramírez,Turismo,Jalisco,Guadalajara,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10966,11/09/2026,Restaurante Ramírez,Turismo,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10967,11/09/2026,Hotel Flores S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10968,12/09/2026,Artesanías María Flores,Artesanos,Veracruz,Tampico Alto,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10969,13/09/2026,Hotel Cruz S.A. de C.V.,Contacto,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10970,13/09/2026,Hotel Hernández,Turismo,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10971,13/09/2026,Hotel Sánchez S.A. de C.V.,Torneos,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10972,16/09/2026,Servicios Flores S.A. de C.V.,Contacto,Querétaro,Querétaro,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10973,17/09/2026,Consultoría Martínez S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10974,18/09/2026,Restaurante García S.A. de C.V.,Negocios,Veracruz,Álamo Temapache,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10975,18/09/2026,Servicios Hernández S.A. de C.V.,Contacto,Nuevo León,Monterrey,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10976,19/09/2026,Taller González S.A. de C.V.,Negocios,Veracruz,Tihuatlán,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10977,20/09/2026,Comercializadora López S.A. de C.V.,Contacto,Veracruz,Poza Rica,Micrositio corporativo,Tarjeta de Crédito,2500,2,5000
+VTA-10978,20/09/2026,Restaurante Cruz,Turismo,Querétaro,Querétaro,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10979,20/09/2026,Inmobiliaria Martínez,Bienes y raíces,Nuevo León,Monterrey,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10980,21/09/2026,Comercializadora Sánchez S.A. de C.V.,Directorio,Veracruz,Tihuatlán,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10981,23/09/2026,Grupo Ramírez S.A. de C.V.,Mapa,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10982,24/09/2026,Inmobiliaria Sánchez,Bienes y raíces,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10983,24/09/2026,Inmobiliaria González,Bienes y raíces,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10984,25/09/2026,Tours López,Turismo,Veracruz,Cerro Azul,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10985,26/09/2026,Estudio Pérez S.A. de C.V.,Entrevistas,Jalisco,Guadalajara,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10986,26/09/2026,Servicios Cruz S.A. de C.V.,Torneos,Veracruz,Álamo Temapache,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10987,27/09/2026,Inmobiliaria González,Bienes y raíces,Nuevo León,Monterrey,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10988,28/09/2026,Restaurante Flores S.A. de C.V.,Entrevistas,Veracruz,Tampico Alto,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10989,28/09/2026,Taller García S.A. de C.V.,Contacto,Veracruz,Papantla,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10990,29/09/2026,Grupo Pérez S.A. de C.V.,Directorio,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-10991,01/10/2026,Boutique López S.A. de C.V.,Contacto,Veracruz,Poza Rica,Banner en pantalla de inicio,Tarjeta de Crédito,3000,1,3000
+VTA-10992,01/10/2026,Restaurante González S.A. de C.V.,Entrevistas,Veracruz,Papantla,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10993,01/10/2026,Inmobiliaria Ramírez,Bienes y raíces,Veracruz,Cerro Azul,Micrositio corporativo,Tarjeta de Débito,2500,1,2500
+VTA-10994,03/10/2026,Consultoría López S.A. de C.V.,Negocios,Veracruz,Tampico Alto,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10995,04/10/2026,Boutique López S.A. de C.V.,Torneos,Veracruz,Tuxpan,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10996,06/10/2026,Inmobiliaria López,Bienes y raíces,Jalisco,Guadalajara,Micrositio corporativo,Tarjeta de Crédito,2500,1,2500
+VTA-10997,06/10/2026,Artesanías Juan Pérez,Artesanos,Veracruz,Álamo Temapache,Apartado en negocio,Tarjeta de Crédito,300,1,300
+VTA-10998,07/10/2026,Estudio Ramírez S.A. de C.V.,Contacto,Veracruz,Tihuatlán,Banner en pantalla de inicio,Tarjeta de Débito,3000,1,3000
+VTA-10999,07/10/2026,Servicios Pérez S.A. de C.V.,Directorio,Veracruz,Tuxpan,Apartado en negocio,Tarjeta de Débito,300,1,300
+VTA-11000,08/10/2026,Agencia Cruz S.A. de C.V.,Torneos,Querétaro,Querétaro,Apartado en negocio,Tarjeta de Crédito,300,1,300
+,,,,,,,,,,2026200

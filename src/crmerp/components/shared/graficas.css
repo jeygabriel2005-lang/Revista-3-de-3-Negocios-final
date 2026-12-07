@@ -1,0 +1,172 @@
+/* Gráfica de barras y mapa (compartidos por ERP y CRM). Usan las variables de .erp */
+
+.graf-scroll {
+  overflow-x: auto;
+}
+.graf {
+  position: relative;
+  min-width: 640px;
+}
+.graf svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.graf-txt {
+  font-size: 12.5px;
+  fill: var(--ink-2);
+  font-family: inherit;
+}
+.graf-rejilla {
+  stroke: var(--linea);
+  stroke-width: 1;
+}
+.graf-eje {
+  stroke: #b9b2a3;
+  stroke-width: 1.5;
+}
+.graf-barra {
+  fill: var(--oro);
+  transition: fill 0.12s ease;
+}
+.graf-barra.activa {
+  fill: #5c4510;
+}
+.graf-franja {
+  fill: var(--oro-claro);
+  opacity: 0.7;
+}
+.graf-guia {
+  stroke: var(--oro);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+}
+
+.graf-tooltip {
+  position: absolute;
+  z-index: 5;
+  min-width: 210px;
+  max-width: 300px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #111;
+  color: #fff;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  pointer-events: none;
+  transform: translateX(-50%);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.graf-tt-fila {
+  color: #d9d4c7;
+}
+.graf-tt-monto {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.15rem;
+  color: #e6c981;
+}
+.graf-tooltip ul {
+  margin: 6px 0 0;
+  padding: 6px 0 0 16px;
+  border-top: 1px solid #333;
+  color: #d9d4c7;
+}
+.graf-tabla-scroll {
+  max-height: 340px;
+  overflow: auto;
+}
+.graf-chica {
+  min-width: 0 !important;
+}
+
+/* Mapa */
+.graf-mapa-grid {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+.graf-mapa-grid > * {
+  min-width: 0;
+}
+.graf-leaflet {
+  height: 440px;
+  border-radius: 10px;
+  border: 1px solid var(--linea);
+  background: #e7e2d6;
+  z-index: 0;
+}
+.graf-leaflet-tt.leaflet-tooltip {
+  background: #111;
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+.graf-leaflet-tt.leaflet-tooltip::before {
+  border-top-color: #111;
+}
+.graf-leaflet-tt span {
+  display: block;
+  color: #d9d4c7;
+}
+.graf-leaflet-tt b {
+  display: block;
+  margin-top: 2px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.1rem;
+  color: #e6c981;
+}
+.graf-subtitulo {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.05rem;
+  margin: 0 0 12px;
+}
+.graf-ranking {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-height: 480px;
+  overflow: auto;
+}
+.graf-ranking li {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+}
+.graf-ranking li.activa {
+  background: var(--oro-claro);
+  border-color: var(--oro);
+}
+.graf-ranking-cab {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+@media (max-width: 960px) {
+  .graf-mapa-grid {
+    grid-template-columns: 1fr;
+  }
+  .graf-leaflet {
+    height: 340px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .graf-barra {
+    transition: none;
+  }
+}
